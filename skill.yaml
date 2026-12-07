@@ -1,0 +1,5 @@
+name: "hermes-whatsapp-voice-setup"
+title: "Skill Thư ký Muse — Dựng trợ lý gọi WhatsApp JARVIS trên Hermes"
+description: "Skill Thư ký Muse: dựng từ đầu hệ thống gọi thoại hai chiều JARVIS qua WhatsApp trên Hermes (plugin hermes-whatsapp-voice) trong môi trường sandbox chặn UDP, gồm sửa transport, Gemini Live, pairing, TURN Cloudflare và build-turn4, tới khi gọi test hai chiều có tiếng thật."
+category: "Work and knowledge"
+include_in_prompt: false
